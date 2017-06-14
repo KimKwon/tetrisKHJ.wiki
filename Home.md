@@ -1,1 +1,5 @@
-Welcome to the tetrisKHJ wiki!
+2017 한양대학교 ERICA캠퍼스 오픈SW의 개발
+
+기말 ASSIGNMENT PROJECT : 테트리스 
+
+2016003309 권혁진
