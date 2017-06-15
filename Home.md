@@ -88,9 +88,7 @@
 - R버튼을 누르면 궁극기 메소드를 실행시킨다.
 - 메소드가 실행되면 보드판에 있는 모든 블록을 blank로 전환시킨다.
 
-
-'''
-def ultimateSkill(self,board):
+`def ultimateSkill(self,board):
         usingUlti = BIGFONT.render("BLOCK CRASH",1,(255,255,255))
         imgNum = 'char'+charNum+'.jpg'
         imgSURF = pygame.image.load(imgNum).convert()
@@ -109,7 +107,6 @@ def ultimateSkill(self,board):
             return 1
 
         else:
-            return 0
-'''
+            return 0`
 
 
