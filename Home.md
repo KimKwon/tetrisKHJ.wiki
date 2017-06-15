@@ -93,7 +93,6 @@
         usingUlti = BIGFONT.render(
             "BLOCK CRASH",
             1,
-
             (255,255,255))
         imgNum = 'char'+charNum+'.jpg'
         imgSURF = pygame.image.load(imgNum).convert()
