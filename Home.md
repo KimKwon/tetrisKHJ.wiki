@@ -89,7 +89,7 @@
 - 메소드가 실행되면 보드판에 있는 모든 블록을 blank로 전환시킨다.
 
 
-`
+'''
 def ultimateSkill(self,board):
         usingUlti = BIGFONT.render(
             "BLOCK CRASH",
@@ -112,6 +112,7 @@ def ultimateSkill(self,board):
             return 1
 
         else:
-            return 0`
+            return 0
+'''
 
 
