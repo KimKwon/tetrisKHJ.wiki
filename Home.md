@@ -57,8 +57,20 @@
 ![](https://github.com/KimKwon/tetrisKHJ/blob/master/menu.png)
 
 * 난이도를 설정할 수 있습니다.
+
+![](https://github.com/KimKwon/tetrisKHJ/blob/master/difficulty.png)
+
+
 * 캐릭터를 고를 수 있습니다. ( 나루토, 겐지 )
+
+![](https://github.com/KimKwon/tetrisKHJ/blob/master/character.png)
+
+
 * 궁극기 스킬을 사용할 수 있으며, 궁극기를 사용하면 보드판 내의 모든 블록이 사라집니다.
+
+
+![](https://github.com/KimKwon/tetrisKHJ/blob/master/ulti.png)
+
 
 
 # 알고리즘
