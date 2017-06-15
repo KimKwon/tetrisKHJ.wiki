@@ -89,5 +89,34 @@
 - 메소드가 실행되면 보드판에 있는 모든 블록을 blank로 전환시킨다.
 
 
+`def ultimateSkill(self,board):
+        usingUlti = BIGFONT.render(
+            "BLOCK CRASH",
+            1,
+
+            (255,255,255))
+        imgNum = 'char'+charNum+'.jpg'
+        imgSURF = pygame.image.load(imgNum).convert()
+
+
+        DISPLAYSURF.blit(imgSURF,(int(self.WINDOWWIDTH/2)-300,int(self.WINDOWHEIGHT/2)-40))
+        effectSound = pygame.mixer.Sound('effect'+soundNum+'.wav')
+        pygame.mixer.Sound.play(effectSound)
+
+
+        if self.score is not 0 and self.score is not 100:
+            DISPLAYSURF.blit(usingUlti,(int(self.WINDOWWIDTH/2)-380,int(self.WINDOWHEIGHT/2)-40))
+            for y in range(self.BOARDHEIGHT):
+                for x in range(self.BOARDWIDTH):
+                    board[x][y] = self.BLANK
+            return 1
+
+        else:
+            return 0`
+
+
+
+
+
 
 
